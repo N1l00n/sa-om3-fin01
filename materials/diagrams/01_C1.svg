@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1030" viewBox="0 0 1280 1030" role="img" aria-label="FIN-01 - контекстная схема C1">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52677e"/></marker></defs>
+<rect width="1280" height="1030" fill="white"/>
+<rect x="500" y="390" width="300" height="160" rx="12" fill="#e6f2ff" stroke="#9badbf" stroke-width="1.7"/>
+<text x="650.0" y="424" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Предварительное</text>
+<text x="650.0" y="455" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">кредитное решение</text>
+<text x="650.0" y="478" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Анкета, проверки, условия</text>
+<rect x="40" y="410" width="240" height="110" rx="12" fill="#f4f2ff" stroke="#9badbf" stroke-width="1.7"/>
+<text x="160.0" y="444" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Клиент пилота</text>
+<text x="160.0" y="475" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Действующий клиент</text>
+<rect x="40" y="620" width="240" height="105" rx="12" fill="#f4f2ff" stroke="#9badbf" stroke-width="1.7"/>
+<text x="160.0" y="654" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Поддержка</text>
+<text x="160.0" y="685" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Просмотр статуса</text>
+<rect x="40" y="190" width="240" height="105" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="160.0" y="224" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Аналитика</text>
+<text x="160.0" y="255" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">События воронки</text>
+<rect x="500" y="60" width="300" height="105" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="650.0" y="94" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Профиль клиента</text>
+<text x="650.0" y="125" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Участие в пилоте</text>
+<rect x="980" y="180" width="260" height="105" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="1110.0" y="214" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">ФНС</text>
+<text x="1110.0" y="245" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Доход за год</text>
+<rect x="980" y="390" width="260" height="105" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="1110.0" y="424" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Внутренний БКИ</text>
+<text x="1110.0" y="455" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Кредитная история</text>
+<rect x="980" y="600" width="260" height="105" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="1110.0" y="634" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Скоринг</text>
+<text x="1110.0" y="665" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Диапазон суммы и риск</text>
+<rect x="40" y="850" width="320" height="110" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="200.0" y="884" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Операторская система</text>
+<text x="200.0" y="915" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Оператор проверяет исключения</text>
+<rect x="480" y="850" width="320" height="110" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="640.0" y="884" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Уведомления</text>
+<text x="640.0" y="915" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Доставка позднего результата</text>
+<rect x="920" y="850" width="320" height="110" rx="12" fill="#f1f3f5" stroke="#9badbf" stroke-width="1.7"/>
+<text x="1080.0" y="884" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24374d">Кредитный конвейер</text>
+<text x="1080.0" y="915" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#24374d">Полная заявка</text>
+<path d="M280 455 L500 455" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="303.8" y="398" width="172.4" height="49" fill="white" rx="3"/>
+<text x="390" y="415" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Отправляет анкету</text>
+<text x="390" y="437" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">запрашивает результат</text>
+<path d="M280 670 L500 515" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="321.4" y="598" width="137.20000000000002" height="27" fill="white" rx="3"/>
+<text x="390" y="615" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Запрос статуса</text>
+<path d="M500 425 L280 245" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="307.6" y="298" width="154.8" height="27" fill="white" rx="3"/>
+<text x="385" y="315" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Передача событий</text>
+<path d="M650 390 L650 165" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="652.0" y="263" width="146.0" height="27" fill="white" rx="3"/>
+<text x="725" y="280" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Проверка пилота</text>
+<path d="M800 420 L980 235" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="861.6" y="303" width="66.80000000000001" height="49" fill="white" rx="3"/>
+<text x="895" y="320" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Запрос</text>
+<text x="895" y="342" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">дохода</text>
+<path d="M800 465 L980 445" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="852.2" y="408" width="75.60000000000001" height="49" fill="white" rx="3"/>
+<text x="890" y="425" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Запрос</text>
+<text x="890" y="447" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">истории</text>
+<path d="M800 515 L980 655" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="856.6" y="558" width="66.80000000000001" height="49" fill="white" rx="3"/>
+<text x="890" y="575" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Оценка</text>
+<text x="890" y="597" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">риска</text>
+<path d="M530 550 L200 850" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="282.0" y="703" width="146.0" height="49" fill="white" rx="3"/>
+<text x="355" y="720" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Создание задачи</text>
+<text x="355" y="742" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">ручной проверки</text>
+<path d="M650 550 L640 850" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="649.6" y="693" width="110.80000000000001" height="49" fill="white" rx="3"/>
+<text x="705" y="710" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Заказ</text>
+<text x="705" y="732" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">уведомления</text>
+<path d="M780 550 L1080 850" fill="none" stroke="#52677e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="865.8" y="703" width="128.4" height="49" fill="white" rx="3"/>
+<text x="930" y="720" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">Создание</text>
+<text x="930" y="742" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#52677e">полной заявки</text>
+<text x="40" y="1005" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#52677e">Стрелка - инициатор действия к получателю, ответы раскрыты в Sequence</text>
+</svg>

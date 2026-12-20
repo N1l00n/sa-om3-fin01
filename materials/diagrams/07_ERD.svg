@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1230" viewBox="0 0 1480 1230" role="img" aria-label="FIN-01 - ER-диаграмма ключевого сценария">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52677e"/></marker></defs>
+<rect width="1480" height="1230" fill="white"/>
+<rect x="20" y="70" width="410" height="203" rx="6" fill="white" stroke="#8da2b8" stroke-width="1.8"/><path d="M20 76 Q20 70 26 70 H424 Q430 70 430 76 V116 H20 Z" fill="#e4f6f2"/>
+<text x="38" y="101" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#24374d">Consent</text>
+<text x="38" y="146" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">PK  consent_id : UUID</text>
+<text x="38" y="173" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">FK  application_id : UUID</text>
+<text x="38" y="200" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">consent_version : VARCHAR(64)</text>
+<text x="38" y="227" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">granted_at : TIMESTAMPTZ</text>
+<text x="38" y="254" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">evidence_ref : TEXT</text>
+<rect x="530" y="70" width="420" height="365" rx="6" fill="white" stroke="#8da2b8" stroke-width="1.8"/><path d="M530 76 Q530 70 536 70 H944 Q950 70 950 76 V116 H530 Z" fill="#e6f2ff"/>
+<text x="548" y="101" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#24374d">Application</text>
+<text x="548" y="146" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">PK  application_id : UUID</text>
+<text x="548" y="173" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">client_id : UUID</text>
+<text x="548" y="200" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">request_key : VARCHAR(64)</text>
+<text x="548" y="227" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">payload_hash : CHAR(64)</text>
+<text x="548" y="254" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">full_name : VARCHAR(250)</text>
+<text x="548" y="281" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">inn : VARCHAR(12)</text>
+<text x="548" y="308" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">requested_amount : DECIMAL(14,2)</text>
+<text x="548" y="335" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">requested_term_months : SMALLINT</text>
+<text x="548" y="362" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">status : VARCHAR(24)</text>
+<text x="548" y="389" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">created_at : TIMESTAMPTZ</text>
+<text x="548" y="416" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">next_retry_at : TIMESTAMPTZ</text>
+<rect x="1050" y="70" width="410" height="284" rx="6" fill="white" stroke="#8da2b8" stroke-width="1.8"/><path d="M1050 76 Q1050 70 1056 70 H1454 Q1460 70 1460 76 V116 H1050 Z" fill="#fff1e5"/>
+<text x="1068" y="101" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#24374d">IntegrationCheck</text>
+<text x="1068" y="146" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">PK  check_id : UUID</text>
+<text x="1068" y="173" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">FK  application_id : UUID</text>
+<text x="1068" y="200" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">provider : VARCHAR(16)</text>
+<text x="1068" y="227" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">attempt_no : INTEGER</text>
+<text x="1068" y="254" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">status : VARCHAR(24)</text>
+<text x="1068" y="281" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">result_ref : TEXT</text>
+<text x="1068" y="308" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">checked_at : TIMESTAMPTZ</text>
+<text x="1068" y="335" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">error_code : VARCHAR(64)</text>
+<rect x="20" y="640" width="410" height="257" rx="6" fill="white" stroke="#8da2b8" stroke-width="1.8"/><path d="M20 646 Q20 640 26 640 H424 Q430 640 430 646 V686 H20 Z" fill="#f4f2ff"/>
+<text x="38" y="671" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#24374d">ManualReview</text>
+<text x="38" y="716" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">PK  review_id : UUID</text>
+<text x="38" y="743" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">FK  application_id : UUID</text>
+<text x="38" y="770" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">external_task_id : VARCHAR(128)</text>
+<text x="38" y="797" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">status : VARCHAR(24)</text>
+<text x="38" y="824" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">reason : VARCHAR(128)</text>
+<text x="38" y="851" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">result : VARCHAR(16)</text>
+<text x="38" y="878" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">resolved_at : TIMESTAMPTZ</text>
+<rect x="530" y="640" width="420" height="365" rx="6" fill="white" stroke="#8da2b8" stroke-width="1.8"/><path d="M530 646 Q530 640 536 640 H944 Q950 640 950 646 V686 H530 Z" fill="#e4f6f2"/>
+<text x="548" y="671" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#24374d">Decision</text>
+<text x="548" y="716" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">PK  decision_id : UUID</text>
+<text x="548" y="743" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">FK  application_id : UUID</text>
+<text x="548" y="770" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">outcome : VARCHAR(16)</text>
+<text x="548" y="797" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">min_amount : DECIMAL(14,2)</text>
+<text x="548" y="824" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">max_amount : DECIMAL(14,2)</text>
+<text x="548" y="851" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">risk_pct : DECIMAL(5,2)</text>
+<text x="548" y="878" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">offered_amount : DECIMAL(14,2)</text>
+<text x="548" y="905" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">annual_rate_pct : DECIMAL(7,4)</text>
+<text x="548" y="932" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">term_months : SMALLINT</text>
+<text x="548" y="959" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">rules_version : VARCHAR(64)</text>
+<text x="548" y="986" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">decided_at : TIMESTAMPTZ</text>
+<rect x="1050" y="640" width="410" height="176" rx="6" fill="white" stroke="#8da2b8" stroke-width="1.8"/><path d="M1050 646 Q1050 640 1056 640 H1454 Q1460 640 1460 646 V686 H1050 Z" fill="#fff1e5"/>
+<text x="1068" y="671" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#24374d">FullApplicationLink</text>
+<text x="1068" y="716" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">PK, FK  application_id : UUID</text>
+<text x="1068" y="743" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">FK  decision_id : UUID</text>
+<text x="1068" y="770" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">full_application_id : VARCHAR(128)</text>
+<text x="1068" y="797" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24374d">created_at : TIMESTAMPTZ</text>
+<path d="M530 215 L430 215" fill="none" stroke="#52677e" stroke-width="2"/>
+<text x="442" y="195" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">1..N</text>
+<text x="518" y="195" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#24374d">1</text>
+<path d="M950 215 L1050 215" fill="none" stroke="#52677e" stroke-width="2"/>
+<text x="962" y="195" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">1</text>
+<text x="1038" y="195" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#24374d">0..N</text>
+<path d="M740 435 L740 640" fill="none" stroke="#52677e" stroke-width="2"/>
+<text x="760" y="465" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">1</text>
+<text x="760" y="625" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">0..1</text>
+<path d="M600 435 L600 550 L225 550 L225 640" fill="none" stroke="#52677e" stroke-width="2"/>
+<text x="620" y="465" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">1</text>
+<text x="245" y="625" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">0..1</text>
+<path d="M880 435 L880 580 L1255 580 L1255 640" fill="none" stroke="#52677e" stroke-width="2"/>
+<text x="900" y="465" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">1</text>
+<text x="1275" y="625" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">0..1</text>
+<path d="M950 790 L1050 790" fill="none" stroke="#52677e" stroke-width="2"/>
+<text x="963" y="770" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24374d">1</text>
+<text x="1037" y="770" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#24374d">0..1</text>
+<path d="M515 206 L515 224" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M430 215 L445 205" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M430 215 L445 215" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M430 215 L445 225" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M965 224 L965 206" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M1050 215 L1035 225" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M1050 215 L1035 215" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M1050 215 L1035 205" fill="none" stroke="#52677e" stroke-width="2"/>
+<circle cx="1023" cy="215" r="4.5" fill="white" stroke="#52677e" stroke-width="1.8"/>
+<path d="M731 450 L749 450" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M749 625 L731 625" fill="none" stroke="#52677e" stroke-width="2"/>
+<circle cx="740" cy="613" r="4.5" fill="white" stroke="#52677e" stroke-width="1.8"/>
+<path d="M591 450 L609 450" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M234 625 L216 625" fill="none" stroke="#52677e" stroke-width="2"/>
+<circle cx="225" cy="613" r="4.5" fill="white" stroke="#52677e" stroke-width="1.8"/>
+<path d="M871 450 L889 450" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M1264 625 L1246 625" fill="none" stroke="#52677e" stroke-width="2"/>
+<circle cx="1255" cy="613" r="4.5" fill="white" stroke="#52677e" stroke-width="1.8"/>
+<path d="M965 799 L965 781" fill="none" stroke="#52677e" stroke-width="2"/>
+<path d="M1035 781 L1035 799" fill="none" stroke="#52677e" stroke-width="2"/>
+<circle cx="1023" cy="790" r="4.5" fill="white" stroke="#52677e" stroke-width="1.8"/>
+<text x="30" y="1170" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#52677e">PK - первичный ключ, FK - внешний ключ, 0..1 - необязательная связь, N - несколько записей</text>
+<text x="30" y="1200" font-family="Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#52677e">client_id относится к внешнему профилю, правила обязательности полей описаны под схемой</text>
+</svg>

@@ -1,0 +1,47 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam sequenceParticipantBackgroundColor #E6F2FF
+skinparam sequenceParticipantBorderColor #8DA2B8
+skinparam sequenceActorBorderColor #52677E
+skinparam sequenceActorBackgroundColor #F4F2FF
+skinparam sequenceLifeLineBorderColor #64748B
+skinparam sequenceArrowColor #344054
+skinparam sequenceGroupBorderColor #A9BFD9
+skinparam sequenceGroupBackgroundColor #FAFCFF
+skinparam sequenceGroupHeaderFontSize 15
+skinparam sequenceMessageAlign center
+skinparam ParticipantPadding 18
+skinparam BoxPadding 10
+skinparam sequenceLifeLineBorderThickness 2
+skinparam sequenceArrowThickness 2
+hide footbox
+autonumber
+participant "Приложение" as M
+participant "API" as A
+participant "Профиль" as P
+database "PostgreSQL" as D
+M -> A : HTTPS / sync POST /preapplications\nrequest_key, анкета, согласие
+A -> P : sync / client_id\nпроверить участие в пилоте
+P --> A : доступ к пилоту
+alt Нет согласия или клиент вне пилота
+ A --> M : причина отказа в приёме\nисточники не вызываются
+else Заявка допустима
+ A -> D : SQL / найти client_id + request_key
+ D --> A : существующая заявка или отсутствие
+ alt Повтор того же запроса
+  A --> M : тот же application_id и статус
+ else Новая заявка
+  A -> D : SQL / транзакция / сохранить Application\nи Consent, status=ACCEPTED
+  D --> A : запись зафиксирована
+  A --> M : 202 / application_id, ACCEPTED
+ end
+end
+ref over A,D : Дальше - обработка сохранённой заявки
+note over M,D
+При ошибке записи API не подтверждает приём
+Тот же ключ с другой анкетой возвращает конфликт
+end note
+@enduml

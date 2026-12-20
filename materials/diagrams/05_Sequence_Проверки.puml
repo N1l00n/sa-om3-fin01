@@ -1,0 +1,65 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam sequenceParticipantBackgroundColor #E6F2FF
+skinparam sequenceParticipantBorderColor #8DA2B8
+skinparam sequenceActorBorderColor #52677E
+skinparam sequenceActorBackgroundColor #F4F2FF
+skinparam sequenceLifeLineBorderColor #64748B
+skinparam sequenceArrowColor #344054
+skinparam sequenceGroupBorderColor #A9BFD9
+skinparam sequenceGroupBackgroundColor #FAFCFF
+skinparam sequenceGroupHeaderFontSize 15
+skinparam sequenceMessageAlign center
+skinparam ParticipantPadding 18
+skinparam BoxPadding 10
+skinparam sequenceLifeLineBorderThickness 2
+skinparam sequenceArrowThickness 2
+hide footbox
+autonumber
+participant "Обработчик" as W
+database "PostgreSQL" as D
+participant "ФНС" as F
+participant "БКИ" as B
+participant "Скоринг" as S
+W -> D : SQL / взять принятую заявку\nstatus=PROCESSING
+D --> W : application_id, анкета, consent_id
+opt Доход ещё не получен
+ W -> F : sync / ИНН, consent_id, период
+ F --> W : доход или ошибка
+ W -> D : SQL / сохранить IntegrationCheck
+end
+opt История ещё не получена
+ W -> B : sync / client_id, consent_id
+ B --> W : история или ошибка
+ W -> D : SQL / сохранить IntegrationCheck
+end
+alt Данные не получены
+ W -> D : SQL / сохранить ошибку и время повтора
+ ref over W,D : Задержка и повтор - следующий фрагмент
+else Данные получены
+ W -> S : sync / анкета, доход, история
+ S --> W : исход оценки, min_amount,\nmax_amount, risk_pct
+ alt Кредитный отказ
+  W -> D : SQL / Decision=DECLINED\nсохранить статус и уведомление
+ else Положительная оценка
+  alt Правила условий доступны
+   W -> W : рассчитать сумму, ставку и срок\nпо версии правил
+   W -> D : SQL / Decision=PREAPPROVED\nсохранить условия и rules_version
+  else Правила недоступны
+   W -> D : SQL / DELAYED / сохранить причину
+  end
+ else Неоднозначный риск
+  W -> D : SQL / создать ManualReview\nstatus=MANUAL_REVIEW
+ else Ошибка скоринга
+  W -> D : SQL / сохранить ошибку и время повтора
+ end
+end
+note over W,D
+Ставка и срок рассчитываются по согласованным правилам
+Если правила недоступны, положительный результат не выдаётся
+Ошибки скоринга обрабатываются как сбой источника, а не кредитный отказ
+end note
+@enduml

@@ -1,0 +1,72 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam sequenceParticipantBackgroundColor #E6F2FF
+skinparam sequenceParticipantBorderColor #8DA2B8
+skinparam sequenceActorBorderColor #52677E
+skinparam sequenceActorBackgroundColor #F4F2FF
+skinparam sequenceLifeLineBorderColor #64748B
+skinparam sequenceArrowColor #344054
+skinparam sequenceGroupBorderColor #A9BFD9
+skinparam sequenceGroupBackgroundColor #FAFCFF
+skinparam sequenceGroupHeaderFontSize 15
+skinparam sequenceMessageAlign center
+skinparam ParticipantPadding 18
+skinparam BoxPadding 10
+skinparam sequenceLifeLineBorderThickness 2
+skinparam sequenceArrowThickness 2
+hide footbox
+autonumber
+participant "Приложение" as M
+participant "API" as A
+participant "Обработчик" as W
+database "PostgreSQL" as D
+participant "Операторская\nсистема" as O
+participant "Уведомления" as N
+participant "Конвейер" as L
+opt Источник временно недоступен
+ loop Повтор с согласованной паузой
+  W -> D : SQL / получить заявку по времени повтора
+  ref over W,D : Повторить неуспешную проверку из фрагмента 2
+  opt Прошло 5 минут без результата
+   W -> D : SQL / status=DELAYED
+  end
+ end
+end
+opt Нужна ручная проверка
+ W -> O : async через API / review_id, application_id,\nпричина и необходимые данные
+ O --> W : task_id
+ ... Проверка до одного рабочего дня ...
+ O -> A : async callback / event_id, review_id, результат
+ A -> D : SQL / сохранить результат ManualReview
+ A --> O : результат принят
+ W -> D : SQL / получить результат ручной проверки
+ W -> W : для положительного результата\nприменить модуль правил условий
+ W -> D : SQL / сохранить Decision, статус\nи задание на уведомление
+end
+par Доставка уведомления
+W -> N : async через API / notification_id, клиент,\nшаблон, application_id
+N --> W : уведомление принято к доставке
+else Чтение статуса в приложении
+loop Пока клиент ждёт результат
+ M -> A : HTTPS / sync GET /preapplications/{id}
+ A -> D : SQL / прочитать статус и доступные условия
+ D --> A : статус и предварительный результат
+ A --> M : результат или состояние ожидания
+end
+end
+opt PREAPPROVED и клиент выбирает полную заявку
+ M -> A : HTTPS / sync / создать полную заявку\napplication_id, decision_id, request_key
+ A -> L : sync / решение и согласованные поля
+ L --> A : full_application_id
+ A -> D : SQL / сохранить FullApplicationLink
+ A --> M : переход к полной заявке
+end
+note over M,L
+DECLINED - предварительный отказ без положительных условий
+DELAYED и MANUAL_REVIEW - ожидание, а не отказ
+Повторы используют те же ID, готовый результат доступен без уведомления
+end note
+@enduml
